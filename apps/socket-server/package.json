@@ -1,0 +1,17 @@
+{
+	"name": "@services/socket-server",
+	"version": "0.1.0",
+	"private": true,
+	"dependencies": {
+		"@socket/commons": "workspace:*",
+		"@types/express": "^5.0.3",
+		"express": "^5.1.0",
+		"ws": "^8.18.3"
+	},
+	"devDependencies": {
+		"@types/node": "^20.19.9",
+		"@types/ws": "^8.18.1",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.8.3"
+	}
+}

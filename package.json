@@ -1,0 +1,17 @@
+{
+	"name": "socket",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"socket:client": "pnpm --filter @services/frontend",
+		"format": "pnpm exec biome format --write"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.12.2",
+	"devDependencies": {
+		"@biomejs/biome": "2.1.2"
+	}
+}
